@@ -478,7 +478,6 @@ aside img {
     overflow-x: auto;
 }
 
-
 @media (max-width: 600px) {
     .puslapio-isdestymas {
         text-align: center;
@@ -581,4 +580,10 @@ aside img {
         color: #F2B866;
     }
 
+}
+
+/*siuosd alyksu naudoju akrtu su JavaScirpt */
+.tamsi {
+    background-color: black;
+    color: white;
 }
